@@ -1,0 +1,5 @@
+# Dự án nằm trong htdocs: chặn Apache của XAMPP trả ra .env, storage và mã nguồn.
+# Chỉ áp dụng khi mở qua /quan-ly-tai-san/..., không ảnh hưởng khi chạy thật.
+<IfModule mod_alias.c>
+    RedirectMatch 404 ^/quan-ly-tai-san/(?!public/)
+</IfModule>
